@@ -112,6 +112,10 @@ app_license = "MIT"
 # 	"ToDo": "custom_app.overrides.CustomToDo"
 # }
 
+override_doctype_class = {
+    "Sales Invoice": "intra_seh.overrides.doctype.sales_invoice.sales_invoice.SalesInvoice"
+}
+
 # Document Events
 # ---------------
 # Hook on document methods and events
